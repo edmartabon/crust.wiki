@@ -51,3 +51,9 @@ Package need:
   ```php artisan crust:seed```
 
 You can visit crust page using /login.
+
+  username: 
+``administrator``
+  
+  password: 
+``1234``
