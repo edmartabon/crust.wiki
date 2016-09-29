@@ -1,1 +1,0 @@
-[Installation](https://github.com/edmartabon/crust/https://github.com/edmartabon/crust/wiki/Installation)
