@@ -1,1 +1,2 @@
-**Installation**
+**Instruction**
+  "Installation":https://github.com/edmartabon/crust/wiki/Installation
