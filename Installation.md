@@ -1,5 +1,3 @@
-Simple user and role management within laravel
-
 Package need:
 * laravel 5
 * PHP 5.4+
