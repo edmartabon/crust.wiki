@@ -52,3 +52,4 @@ Package need:
 
   ```php artisan crust:seed```
 
+You can visit crust page using /login.
