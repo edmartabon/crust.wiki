@@ -36,7 +36,7 @@ public function authenticate(HumanInterface $human, Request $request)
 
 ### Successful Login
 
-In your ``redirect`` array found in ``config/crust.php`` You can redirect the user to the specific page base of his role after successful login
+In your ``redirect`` array found in ``config/crust.php`` You can redirect the user to the specific page base on his role after successful login
 
 ```php
 'redirect' => [
