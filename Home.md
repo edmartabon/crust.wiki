@@ -1,3 +1,3 @@
 * [Installation](https://github.com/edmartabon/crust/wiki/Installation)
-* [Configuration](https://github.com/edmartabon/crust/wiki/Configuration)
+* [Authentication](https://github.com/edmartabon/crust/wiki/Authentication)
 * [Human](https://github.com/edmartabon/crust/wiki/Authentication)
