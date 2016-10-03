@@ -1,5 +1,4 @@
 **Instructions**
   "1. Installation":https://github.com/edmartabon/crust/wiki/Installation
-  "2. Configuration":https://github.com/edmartabon/crust/wiki/Configuration
-  "3. Authentication":https://github.com/edmartabon/crust/wiki/Authentication
-  "4. Human":https://github.com/edmartabon/crust/wiki/Human
+  "2. Authentication":https://github.com/edmartabon/crust/wiki/Authentication
+  "3. Human":https://github.com/edmartabon/crust/wiki/Human
