@@ -2,6 +2,10 @@
 Add ``Crust`` to your module by using ``Human`` facade or use namespace
 
 ```php
+use Human;
+```
+Or 
+```php
 use Crust\Contracts\HumanInterface;
 ```
 
@@ -33,13 +37,28 @@ public function authenticate(HumanInterface $human, Request $request)
 }
 ```
 
+To check if user is authenticated 
+```php
+if (Human::isAuth()) {
+   // Do Something
+}
+```
 
 ### Successful Login
 
-In your ``redirect`` array found in ``config/crust.php`` You can redirect the user to the specific page base on his role after successful login
+In your ``redirect`` array found in ``config/crust.php``. After successful login you can navigate user to specific page base on it's role.
 
 ```php
 'redirect' => [
     'administrator' => '/crust',
     'manager'       => '/manager',
 ],
+```
+
+### Logout
+
+To logout user 
+
+```php
+Human::logout();
+```
