@@ -1,4 +1,4 @@
-### Authentication
+### Use
 Add ``Crust`` to your module by using ``Human`` facade or use namespace
 
 ```php
@@ -9,7 +9,7 @@ Or
 use Crust\Contracts\HumanInterface;
 ```
 
-
+### Authentication
 Example authentication
 ```php
 public function authenticate(HumanInterface $human, Request $request)
