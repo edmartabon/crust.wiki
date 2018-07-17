@@ -5,11 +5,12 @@ Package need:
 ### 1. Package Configuration
   * Install via composer - edit your ```composer.json``` to require the package.
 
-    ```json
+  ```json
 "require": {
         "edmartabon/crust": "1.*"
 }
 ```
+
     Then run ```composer update``` in your terminal to pull it in.
 
   * Install via terminal:
